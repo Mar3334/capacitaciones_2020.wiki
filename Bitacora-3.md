@@ -1,5 +1,5 @@
 
-Miércoles 30 de Septiembre: desde las 10:15 AM hasta las 11:45 AM participe en la capacitación acerca de visión comunicacional en la cual se introdujo que es una imagen y los espacios de colores RGB/HSV. Cambien se introdujo la misión semanal, la cual consistía en modificar el archivo det_pato.py para que el programa detectara los patos en la simulación mediante su color, para ello se mostraron comando útiles para esta tarea.
+Miércoles 30 de Septiembre: desde las 10:15 AM hasta las 11:45 AM participe en la capacitación acerca de visión computacional en la cual se introdujo que es una imagen y los espacios de colores RGB/HSV. Cambien se introdujo la misión semanal, la cual consistía en modificar el archivo det_pato.py para que el programa detectara los patos en la simulación mediante su color, para ello se mostraron comando útiles para esta tarea.
 
 Viernes 2 de Octubre: entre las 04:15 PM y las 05:45 PM se realizó el periodo de consultas correspondientes al desafío semanal. Durante este periodo se explicaron algunas de las instrucciones y comandos dentro del archivo det_pato.py original.
 
