@@ -3,7 +3,7 @@ Miércoles 30 de Septiembre: desde las 10:15 AM hasta las 11:45 AM participe ne 
 
 Viernes 2 de Octubre: entre las 04:15 PM y las 05:45 PM se realizó el periodo de consultas correspondientes al desafío semanal. Durante este periodo se explicaron algunas de las instrucciones y comandos dentro del archivo det_pato.py original.
 
-Lunes 6 de Octubre: Después de las 10:00 AM empece a trabajar en el desafió semanal, seguí las instrucciones dentro del archivo y luego empece a "jugar" con los comandos para ver que ocurría, después de aprender como funcionaban comencé  a trabajar para conseguir el objetivo de la misión.
+Lunes 5 de Octubre: Después de las 10:00 AM empece a trabajar en el desafió semanal, seguí las instrucciones dentro del archivo y luego empece a "jugar" con los comandos para ver que ocurría, después de aprender como funcionaban comencé  a trabajar para conseguir el objetivo de la misión.
  
 **Imagen "pato detectado"**: https://ibb.co/syBcThL
 **Imagen "pato filtrado"** : https://ibb.co/cb6gv10
